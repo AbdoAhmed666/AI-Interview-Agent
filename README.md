@@ -353,14 +353,13 @@ There is no public instance running at the moment.
 │   ├── knowledge_base/         per-role technical material
 │   ├── alembic/versions/       six migrations
 │   └── test_*.py               the backend suite
-├── frontend/
-│   ├── app/                    login · register · dashboard · interview
-│   │                           history · profile
-│   ├── components/interview/
-│   ├── hooks/useInterview.ts   interview state and the submit/resume flow
-│   ├── lib/                    axios · sessionStatus · analytics
-│   └── services/               API clients
-└── docs/LEARNING.md
+└── frontend/
+    ├── app/                    login · register · dashboard · interview
+    │                           history · profile
+    ├── components/interview/
+    ├── hooks/useInterview.ts   interview state and the submit/resume flow
+    ├── lib/                    axios · sessionStatus · analytics
+    └── services/               API clients
 ```
 
 ---
@@ -379,16 +378,6 @@ Stated plainly, because they decide where this can and cannot be run:
 - **No structured observability** — no metrics, no tracing, no error tracking.
 - **Rate limiting is in-process**, so each replica would enforce its own share.
 - **Voice and video interviews are not implemented.** They are ideas, not code.
-
----
-
-## Studying this codebase
-
-[`docs/LEARNING.md`](docs/LEARNING.md) maps the project for anyone who wants to
-understand it rather than just run it: the path a single request takes, the
-durable state machine and its locks, the RAG pipeline, the test suite, the
-container setup, and the decisions behind each — with the questions worth being
-able to answer about every one.
 
 ---
 
